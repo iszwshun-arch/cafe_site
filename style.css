@@ -59,10 +59,12 @@ time{
 .news h2{
     margin: 0px auto;
     font-size: 36px;
+    color: aliceblue;
 }
 
 .newsList {
     width: 80%;
+    height:auto;
     margin-left: auto;
     margin-bottom: 100px;
     background-color: #f5f0e8;
@@ -157,4 +159,53 @@ margin-left: 30px;
 .products p{
     max-width: 500px;
     line-height: 2;
+}
+
+@media (max-width: 768px){
+
+    .hero {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+    }
+    .hero img{
+        width:80%;
+        height: 300px;
+        margin: 20px 0;
+        border-radius: 30px;
+        object-fit: cover;
+    }
+
+    .title{
+         margin: 0;
+    }
+
+    .news{
+    flex-direction: column;  
+    align-items: center;
+    }
+
+    .newsList {
+    margin-left: 0;
+    }
+
+    .newsList li{
+    min-height: 100px;
+    height: auto;
+    flex-wrap: wrap;
+}
+
+    .products{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .products img{
+        width:80%;
+        height:auto;
+        margin: 30px auto;
+    }
+    .productsText{
+         margin-bottom: 30px;
+    }
 }

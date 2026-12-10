@@ -5,6 +5,44 @@
     box-sizing: border-box;
 }
 
+.header{
+    background-color: rgb(88, 55, 1);
+    display: flex;
+    align-items: center;
+    height:auto;
+    width:100%;
+}
+.logo{
+    height:auto;
+    width:50%;
+    margin:10px 0;
+    font-size: 40px;
+    font-family: serif;
+    color:aliceblue;
+}
+.nav{
+    margin-left:auto;
+}
+.nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin-right:100px;
+}
+.nav li{
+    color:aliceblue;
+    font-size: 30px;
+    font-family: serif;
+}
+.nav a,
+a:active,
+a:visited
+{
+    color:aliceblue;
+}
+.nav a:hover{
+    color: burlywood;
+}
 body {
     margin: 0;
 }
@@ -162,6 +200,18 @@ margin-left: 30px;
 }
 
 @media (max-width: 768px){
+
+    .logo{
+    font-size: 30px;
+    color:aliceblue;
+    }
+    .nav ul{
+        margin-right:3opx;
+        gap: 15px;
+    }
+    .nav li{
+        font-size: 15px;
+    }
 
     .hero {
         flex-direction: column;

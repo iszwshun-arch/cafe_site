@@ -6,7 +6,19 @@
     <title>架空のカフェ</title>
      <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <header class ="header">
+        <a href="#" class="logo">Cafe Lumière</a>
+        <nav class ="nav">
+            <ul>
+                <li><a href="#news">News</a></li>
+                <li><a href="#craftmanship">Our Craft</a></li>
+                <li><a href="#products">Products</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <main>
         <div class ="mainBg"> 
             <section class = "hero">
@@ -22,14 +34,14 @@
                 alt ="淹れられているコーヒー">
             </section>
 
-            <section class = "news">
+            <section class = "news" id ="news">
                 <h2>新着情報</h2>
                 <ul class ="newsList">
                     <li>
                         <img src ="images/chocoCake.webp"
                         alt ="チョコケーキ">
                         <div class ="newsInfo">
-                            <time datetime="2026-12-1">2026年12月1日</time>
+                            <time datetime="2026-12-01">2026年12月1日</time>
                             <span>お知らせ</span>
                         </div>
         
@@ -40,7 +52,7 @@
                         <img src ="images/acdc9f0babbe9ca6e7702aa3253b23d1_w.jpeg"
                         alt ="クリスマスケーキ">
                         <div class ="newsInfo">
-                            <time datetime="2026-12-3">2026年12月3日</time>
+                            <time datetime="2026-12-03">2026年12月3日</time>
                             <span>お知らせ</span>
                         </div>
                         <a href ="#">クリスマスケーキ</a>
@@ -60,7 +72,7 @@
 
             </section>
 
-            <section class = "craftmanship">
+            <section class = "craftmanship" id ="craftmanship">
                 <h2 class = "craftmanshipTitle">
                     一杯のコーヒーから<br>
                     心ほどける<br>
@@ -84,9 +96,10 @@
 
             </section>
 
-            <section class = "products">
+            <section class = "products" id ="products">
                 
-                <img src ="images/cake-3418113_1280.jpg">
+                <img src ="images/cake-3418113_1280.jpg"
+                alt ="カフェのケーキ">
                 <div class ="productsText">
                 <p class ="sub">Products</p>
                     <h2>商品紹介</h2>
@@ -98,11 +111,6 @@
                 
             </section>
         </div>
-
-         <section class = "history">
-
-        </section>
-
 
 
     </main>
